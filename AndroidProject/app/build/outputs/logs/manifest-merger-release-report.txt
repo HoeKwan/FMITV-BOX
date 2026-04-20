@@ -1,0 +1,806 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:1-155:12
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:1-155:12
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:1-155:12
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:1-155:12
+MERGED from [androidx.databinding:databinding-adapters:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\f2ca9b8998e84506e10bc5bbd5b81062\transformed\databinding-adapters-8.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:databinding-ktx:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\37c71b9aa6ce4407523adfe5dab07213\transformed\jetified-databinding-ktx-8.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:databinding-runtime:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\22855746f60af18f7ae44eb767dab960\transformed\databinding-runtime-8.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [org.conscrypt:conscrypt-android:2.5.2] C:\Users\Hoe\.gradle\caches\transforms-3\e2d5130c747f2b6c5d93ba396729dbd6\transformed\jetified-conscrypt-android-2.5.2\AndroidManifest.xml:2:1-13:12
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\7f655312c5adbb25e93a12686107e54d\transformed\material-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.kingja.loadsir:loadsir:1.3.8] C:\Users\Hoe\.gradle\caches\transforms-3\5bde0101d1a0c3c50769b49f197aa2cd\transformed\jetified-loadsir-1.3.8\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Hoe\.gradle\caches\transforms-3\41f666fb5ee8b58573c3913f0d3ffc21\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:2:1-41:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Hoe\.gradle\caches\transforms-3\55312734cc0f64884a3b0a7e5af4cd93\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Hoe\.gradle\caches\transforms-3\495f6fe4d579b1279824523983beb645\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\8f1313c3b6ec8b1e199066ea192151b0\transformed\jetified-lifecycle-runtime-ktx-2.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-extensions:2.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\a48076c3af48599ccee974799d507679\transformed\lifecycle-extensions-2.2.0\AndroidManifest.xml:17:1-27:12
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\Hoe\.gradle\caches\transforms-3\3b596da150b878d7e838353904c904e2\transformed\jetified-glide-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.owen:tv-recyclerview:3.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\6b31a32cdfa23f1f7aff5e0ca27b3618\transformed\jetified-tv-recyclerview-3.0.0\AndroidManifest.xml:2:1-14:12
+MERGED from [com.alibaba.android:vlayout:1.2.37] C:\Users\Hoe\.gradle\caches\transforms-3\517081eef36285850b1f865f7cf5387a\transformed\jetified-vlayout-1.2.37\AndroidManifest.xml:25:1-35:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Hoe\.gradle\caches\transforms-3\913b2c12017a9245fbf393eb5f06e9fb\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Hoe\.gradle\caches\transforms-3\66ff672102f07db36abcc36af8f997be\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\73447672e14a9ac595545c94ccc9d10b\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Hoe\.gradle\caches\transforms-3\e5772e82421c1a160bc50860daedc98d\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.6.0] C:\Users\Hoe\.gradle\caches\transforms-3\2d02e35941854731e886c97dc7a995b5\transformed\jetified-activity-1.6.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\92e7fcefa5a34c374ca5a4bf369d424b\transformed\jetified-lifecycle-viewmodel-savedstate-2.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\aeeecc8457fd9d6b604bef1f0c0fe1f8\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\64c498425c8ba4f6caeaafc4324e6688\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\8fbc0464a1fcc64714271cfff3c309a8\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\1a622273ead8edf3424ebadacc1e3103\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\e856ed8a4c1e2ef0985a278907767c2d\transformed\lifecycle-viewmodel-2.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\48983c6c723ef31e25dccc0e0a4e5954\transformed\jetified-savedstate-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\bad292828f10805cbc21db9810325d1e\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.room:room-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0416bdc4e3e91a0dbd8dc26e262afe6d\transformed\room-runtime-2.5.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.sqlite:sqlite-framework:2.3.1] C:\Users\Hoe\.gradle\caches\transforms-3\593cf415ade67e1af969b1d7934ccef0\transformed\sqlite-framework-2.3.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.3.1] C:\Users\Hoe\.gradle\caches\transforms-3\45deda8d0c740e66d2bbafb3846e10ef\transformed\sqlite-2.3.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-datasource-rtmp:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\9e42c8af7cabfbcbaaff45e4cc09b444\transformed\jetified-media3-datasource-rtmp-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-extractor:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\2c576a67eeb1257afa1d70e17c2b29cb\transformed\jetified-media3-extractor-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-container:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\1f9ba74a138efed71685003f87023b44\transformed\jetified-media3-container-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-datasource:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\79456e38a897d9b0d08213cc865f7925\transformed\jetified-media3-datasource-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-decoder:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\e698adab07a7347aa49fbe0ea3b8bfc3\transformed\jetified-media3-decoder-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-database:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\5434672a404847bab7d48be67d18336c\transformed\jetified-media3-database-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-common:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\c034ca3ffc90308ac757c5127ce24c3b\transformed\jetified-media3-common-1.1.1\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.media3:media3-exoplayer-dash:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\bafb5975af88bcff20cd8326c631907b\transformed\jetified-media3-exoplayer-dash-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-exoplayer-hls:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\fa87ad78241399ec208d03ad5e097cd3\transformed\jetified-media3-exoplayer-hls-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-exoplayer-rtsp:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\66b761cb22b6918e52d001e9409f5e7d\transformed\jetified-media3-exoplayer-rtsp-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-exoplayer:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\084c44342d0ecf2cf24b2fb6e99f3562\transformed\jetified-media3-exoplayer-1.1.1\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.databinding:viewbinding:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\33c12de2e3cef2fbd0f517a345ef194f\transformed\jetified-viewbinding-8.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\1fa09ee607a91421d7020b102a79c9fc\transformed\jetified-lifecycle-service-2.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\8e7d6f9c2ad745942b4f700c499fb9bb\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\0d6a8e86ecc9a73b5a313a6ce1665202\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\c054247befaa27079c056227eaca2b23\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\48953a60982ce104112f6d05e29b7c03\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\0d6e7a25a6f76ae8c0482b72334b2770\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\c89336cd5eb26a38524c1368e051f22c\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\57ac3ec5d01e2781d2fd4ef1910fa2f1\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\0ad941c3bcb810df811d1bbd79a47496\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\0de690a31ba025d736d8103fe042f77c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\667da96861da60ee5aa312b7363920df\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media:media:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\f65f081329dbfae74b466100c9860ee4\transformed\media-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\3551d602054b8c1f2837479bd6af70e2\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\0edc0d82dd5ca0ef17d96f63324e3abb\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Hoe\.gradle\caches\transforms-3\b5347feb453e804961a927a5ae0bab6a\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:17:1-37:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0a633326b6179905f99d46acf17571c2\transformed\lifecycle-runtime-2.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\500a5c1273dc8080fef9c9becf693251\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\33021b53baae6e558530d452e1eaf19d\transformed\lifecycle-livedata-2.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\42f606979d85db1b92bdc58ac2750d5b\transformed\lifecycle-livedata-core-2.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\9b22e38400c9691b5d3ace80da5d2e9f\transformed\core-runtime-2.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\c3c5b0a098f7df8032bd01f16d1003f0\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\Hoe\.gradle\caches\transforms-3\469449c8220ed32660b06ab85bf61db0\transformed\jetified-gifdecoder-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\Hoe\.gradle\caches\transforms-3\2fef47346417d4c0a08a80cca0c64df2\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f34b13c23c9b0fad233ac19efce7fc17\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\2239491e4c000a833da5b1aad9657acf\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\d99c6809174e6a0f1912cdfd62582a9a\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\4cbb1f8961ba69f0ae26dc1a3f8f85b1\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\f0f6bf3bf8ecec98ce098c661838f80e\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\37e8932930271c1caf7b7009510a638e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\a8433e43d2d9c93d9242e2d29af6b749\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [io.github.inflationx:calligraphy3:3.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f0a6188c06bfb887f52df47b589b49a8\transformed\jetified-calligraphy3-3.1.1\AndroidManifest.xml:2:1-13:12
+MERGED from [io.github.inflationx:viewpump:2.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\7ad2de18a779d964f7e97844a29b19ea\transformed\jetified-viewpump-2.1.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Hoe\.gradle\caches\transforms-3\49193f0a61c2f60c0ed2c4148e16420d\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.thegrizzlylabs:sardine-android:0.8] C:\Users\Hoe\.gradle\caches\transforms-3\3b4bf4402adecff285477f5684062a18\transformed\jetified-sardine-android-0.8\AndroidManifest.xml:2:1-7:12
+MERGED from [:quickjs] C:\Users\Hoe\StudioProjects\FMITV_Box\quickjs\build\intermediates\merged_manifest\release\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.alidili:FlowLayout:v1.5] C:\Users\Hoe\.gradle\caches\transforms-3\3bd9242b25e6cc03ed62f6a18f584a33\transformed\jetified-FlowLayout-v1.5\AndroidManifest.xml:2:1-17:12
+MERGED from [androidx.multidex:multidex:2.0.1] C:\Users\Hoe\.gradle\caches\transforms-3\7e809b5f5fd576197297903043512619\transformed\multidex-2.0.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.CymChad:BaseRecyclerViewAdapterHelper:2.9.49-androidx] C:\Users\Hoe\.gradle\caches\transforms-3\8d61991eeace42821f675c730c4a500e\transformed\jetified-BaseRecyclerViewAdapterHelper-2.9.49-androidx\AndroidManifest.xml:2:1-11:12
+MERGED from [com.orhanobut:hawk:2.0.1] C:\Users\Hoe\.gradle\caches\transforms-3\d96504a8fe9c9cbf5171c21d70e5a014\transformed\jetified-hawk-2.0.1\AndroidManifest.xml:2:1-8:12
+MERGED from [me.jessyan:autosize:1.2.1] C:\Users\Hoe\.gradle\caches\transforms-3\89a2fcc39357edeef90855f63b100c13\transformed\jetified-autosize-1.2.1\AndroidManifest.xml:2:1-19:12
+MERGED from [org.greenrobot:eventbus:3.3.1] C:\Users\Hoe\.gradle\caches\transforms-3\ce681af3425a78996c478f89c0d90bf6\transformed\jetified-eventbus-3.3.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.aliyun.sdk.android:AliyunPlayer:5.5.1.0-full] C:\Users\Hoe\.gradle\caches\transforms-3\45cfc3e94be514e527dcd1bd4b21dc09\transformed\jetified-AliyunPlayer-5.5.1.0-full\AndroidManifest.xml:2:1-11:12
+MERGED from [com.alivc.conan:AlivcConan:0.9.5] C:\Users\Hoe\.gradle\caches\transforms-3\9e0c9bca9b3e594ac0a36af15a7ffb36\transformed\jetified-AlivcConan-0.9.5\AndroidManifest.xml:2:1-13:12
+MERGED from [xyz.doikki.android.dkplayer:dkplayer-ui:3.3.7] C:\Users\Hoe\.gradle\caches\transforms-3\23e34504260b8006f6a90d7c636a2035\transformed\jetified-dkplayer-ui-3.3.7\AndroidManifest.xml:2:1-9:12
+MERGED from [xyz.doikki.android.dkplayer:videocache:3.3.7] C:\Users\Hoe\.gradle\caches\transforms-3\861a18e27bab4a8cf5c43353420458c2\transformed\jetified-videocache-3.3.7\AndroidManifest.xml:2:1-11:12
+MERGED from [org.xwalk:xwalk_shared_library:23.53.589.4] C:\Users\Hoe\.gradle\caches\transforms-3\7b7c949e7384ba7deb3999638ea1fe92\transformed\jetified-xwalk_shared_library-23.53.589.4\AndroidManifest.xml:1:1-9:12
+MERGED from [com.github.hedzr:android-file-chooser:v1.2.0-final] C:\Users\Hoe\.gradle\caches\transforms-3\7175dfdf00a09b134163e6e37d2af979\transformed\jetified-android-file-chooser-v1.2.0-final\AndroidManifest.xml:2:1-18:12
+MERGED from [com.facebook.conceal:conceal:1.1.3] C:\Users\Hoe\.gradle\caches\transforms-3\b8cdad3b64b7a60946a1442e12aeeebf\transformed\jetified-conceal-1.1.3\AndroidManifest.xml:7:1-16:12
+MERGED from [io.antmedia:rtmp-client:3.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\819ca74be1a418d5b1e3dfd1c6ed45be\transformed\jetified-rtmp-client-3.2.0\AndroidManifest.xml:2:1-11:12
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:1-155:12
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:1-155:12
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:1-155:12
+	package
+		INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:1-155:12
+		INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:1-155:12
+		INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:1-155:12
+		INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:2:11-69
+uses-feature#android.hardware.touchscreen
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:5:5-7:36
+	android:required
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:7:9-33
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:6:9-52
+uses-feature#android.software.leanback
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:8:5-10:36
+	android:required
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:10:9-33
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:9:9-49
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:12:5-67
+MERGED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:26:5-67
+MERGED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:26:5-67
+MERGED from [io.antmedia:rtmp-client:3.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\819ca74be1a418d5b1e3dfd1c6ed45be\transformed\jetified-rtmp-client-3.2.0\AndroidManifest.xml:9:5-67
+MERGED from [io.antmedia:rtmp-client:3.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\819ca74be1a418d5b1e3dfd1c6ed45be\transformed\jetified-rtmp-client-3.2.0\AndroidManifest.xml:9:5-67
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:12:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:13:5-79
+MERGED from [androidx.media3:media3-common:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\c034ca3ffc90308ac757c5127ce24c3b\transformed\jetified-media3-common-1.1.1\AndroidManifest.xml:24:5-79
+MERGED from [androidx.media3:media3-common:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\c034ca3ffc90308ac757c5127ce24c3b\transformed\jetified-media3-common-1.1.1\AndroidManifest.xml:24:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\084c44342d0ecf2cf24b2fb6e99f3562\transformed\jetified-media3-exoplayer-1.1.1\AndroidManifest.xml:24:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\084c44342d0ecf2cf24b2fb6e99f3562\transformed\jetified-media3-exoplayer-1.1.1\AndroidManifest.xml:24:5-79
+MERGED from [com.alivc.conan:AlivcConan:0.9.5] C:\Users\Hoe\.gradle\caches\transforms-3\9e0c9bca9b3e594ac0a36af15a7ffb36\transformed\jetified-AlivcConan-0.9.5\AndroidManifest.xml:11:5-79
+MERGED from [com.alivc.conan:AlivcConan:0.9.5] C:\Users\Hoe\.gradle\caches\transforms-3\9e0c9bca9b3e594ac0a36af15a7ffb36\transformed\jetified-AlivcConan-0.9.5\AndroidManifest.xml:11:5-79
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:13:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:14:5-76
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:14:22-73
+uses-permission#android.permission.CHANGE_WIFI_MULTICAST_STATE
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:15:5-86
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:15:22-83
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:16:5-77
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:16:22-74
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:17:5-80
+MERGED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:27:5-80
+MERGED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:27:5-80
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:17:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:18:5-81
+MERGED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:28:5-81
+MERGED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:28:5-81
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:18:22-78
+uses-permission#android.permission.MANAGE_EXTERNAL_STORAGE
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:19:5-82
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:19:22-79
+uses-permission#android.permission.REQUEST_INSTALL_PACKAGES
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:20:5-83
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:20:22-80
+uses-permission#android.permission.REQUEST_DELETE_PACKAGES
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:21:5-82
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:21:22-79
+uses-permission#android.permission.QUERY_ALL_PACKAGES
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:22:5-23:53
+	tools:ignore
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:23:9-50
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:22:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:24:5-77
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:24:22-74
+uses-permission#android.permission.ACCESS_DOWNLOAD_MANAGER
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:25:5-82
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:25:22-79
+uses-permission#android.permission.ACCESS_MEDIA_LOCATION
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:26:5-80
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:26:22-77
+queries
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:28:5-32:15
+intent#action:name:.ui.activity.AppsActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:29:9-31:18
+action#.ui.activity.AppsActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:30:13-64
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:30:21-61
+application
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:34:5-153:19
+MERGED from [org.conscrypt:conscrypt-android:2.5.2] C:\Users\Hoe\.gradle\caches\transforms-3\e2d5130c747f2b6c5d93ba396729dbd6\transformed\jetified-conscrypt-android-2.5.2\AndroidManifest.xml:11:5-20
+MERGED from [org.conscrypt:conscrypt-android:2.5.2] C:\Users\Hoe\.gradle\caches\transforms-3\e2d5130c747f2b6c5d93ba396729dbd6\transformed\jetified-conscrypt-android-2.5.2\AndroidManifest.xml:11:5-20
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\7f655312c5adbb25e93a12686107e54d\transformed\material-1.4.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\7f655312c5adbb25e93a12686107e54d\transformed\material-1.4.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Hoe\.gradle\caches\transforms-3\41f666fb5ee8b58573c3913f0d3ffc21\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Hoe\.gradle\caches\transforms-3\41f666fb5ee8b58573c3913f0d3ffc21\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:9:5-39:19
+MERGED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:9:5-39:19
+MERGED from [androidx.lifecycle:lifecycle-extensions:2.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\a48076c3af48599ccee974799d507679\transformed\lifecycle-extensions-2.2.0\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.lifecycle:lifecycle-extensions:2.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\a48076c3af48599ccee974799d507679\transformed\lifecycle-extensions-2.2.0\AndroidManifest.xml:24:5-25:19
+MERGED from [com.owen:tv-recyclerview:3.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\6b31a32cdfa23f1f7aff5e0ca27b3618\transformed\jetified-tv-recyclerview-3.0.0\AndroidManifest.xml:11:5-12:19
+MERGED from [com.owen:tv-recyclerview:3.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\6b31a32cdfa23f1f7aff5e0ca27b3618\transformed\jetified-tv-recyclerview-3.0.0\AndroidManifest.xml:11:5-12:19
+MERGED from [androidx.room:room-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0416bdc4e3e91a0dbd8dc26e262afe6d\transformed\room-runtime-2.5.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0416bdc4e3e91a0dbd8dc26e262afe6d\transformed\room-runtime-2.5.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Hoe\.gradle\caches\transforms-3\b5347feb453e804961a927a5ae0bab6a\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Hoe\.gradle\caches\transforms-3\b5347feb453e804961a927a5ae0bab6a\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f34b13c23c9b0fad233ac19efce7fc17\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f34b13c23c9b0fad233ac19efce7fc17\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\d99c6809174e6a0f1912cdfd62582a9a\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\d99c6809174e6a0f1912cdfd62582a9a\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [io.github.inflationx:calligraphy3:3.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f0a6188c06bfb887f52df47b589b49a8\transformed\jetified-calligraphy3-3.1.1\AndroidManifest.xml:11:5-20
+MERGED from [io.github.inflationx:calligraphy3:3.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f0a6188c06bfb887f52df47b589b49a8\transformed\jetified-calligraphy3-3.1.1\AndroidManifest.xml:11:5-20
+MERGED from [com.github.alidili:FlowLayout:v1.5] C:\Users\Hoe\.gradle\caches\transforms-3\3bd9242b25e6cc03ed62f6a18f584a33\transformed\jetified-FlowLayout-v1.5\AndroidManifest.xml:11:5-15:19
+MERGED from [com.github.alidili:FlowLayout:v1.5] C:\Users\Hoe\.gradle\caches\transforms-3\3bd9242b25e6cc03ed62f6a18f584a33\transformed\jetified-FlowLayout-v1.5\AndroidManifest.xml:11:5-15:19
+MERGED from [me.jessyan:autosize:1.2.1] C:\Users\Hoe\.gradle\caches\transforms-3\89a2fcc39357edeef90855f63b100c13\transformed\jetified-autosize-1.2.1\AndroidManifest.xml:11:5-17:19
+MERGED from [me.jessyan:autosize:1.2.1] C:\Users\Hoe\.gradle\caches\transforms-3\89a2fcc39357edeef90855f63b100c13\transformed\jetified-autosize-1.2.1\AndroidManifest.xml:11:5-17:19
+MERGED from [xyz.doikki.android.dkplayer:videocache:3.3.7] C:\Users\Hoe\.gradle\caches\transforms-3\861a18e27bab4a8cf5c43353420458c2\transformed\jetified-videocache-3.3.7\AndroidManifest.xml:9:5-20
+MERGED from [xyz.doikki.android.dkplayer:videocache:3.3.7] C:\Users\Hoe\.gradle\caches\transforms-3\861a18e27bab4a8cf5c43353420458c2\transformed\jetified-videocache-3.3.7\AndroidManifest.xml:9:5-20
+MERGED from [com.github.hedzr:android-file-chooser:v1.2.0-final] C:\Users\Hoe\.gradle\caches\transforms-3\7175dfdf00a09b134163e6e37d2af979\transformed\jetified-android-file-chooser-v1.2.0-final\AndroidManifest.xml:11:5-16:19
+MERGED from [com.github.hedzr:android-file-chooser:v1.2.0-final] C:\Users\Hoe\.gradle\caches\transforms-3\7175dfdf00a09b134163e6e37d2af979\transformed\jetified-android-file-chooser-v1.2.0-final\AndroidManifest.xml:11:5-16:19
+	android:requestLegacyExternalStorage
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:46:9-52
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:37:9-70
+	android:largeHeap
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:42:9-33
+	android:icon
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:39:9-42
+	android:banner
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:40:9-46
+	android:networkSecurityConfig
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:43:9-69
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:44:9-35
+	android:label
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:41:9-41
+	android:hardwareAccelerated
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:38:9-43
+	android:allowBackup
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:36:9-35
+	android:theme
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:45:9-52
+	android:usesCleartextTraffic
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:47:9-44
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:35:9-33
+activity#cn.fmitv.tvbox.ui.activity.SplashActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:49:9-60:20
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:52:13-56
+	android:exported
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:51:13-36
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:53:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:50:13-55
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER+category:name:android.intent.category.LEANBACK_LAUNCHER
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:54:13-59:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:55:17-69
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:55:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:57:17-77
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:57:27-74
+category#android.intent.category.LEANBACK_LAUNCHER
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:58:17-86
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:58:27-83
+activity#cn.fmitv.tvbox.ui.activity.HomeActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:61:9-66:20
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:63:13-47
+	android:exported
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:64:13-36
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:65:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:62:13-53
+activity#cn.fmitv.tvbox.ui.activity.ProfileActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:67:9-71:20
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:69:13-47
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:70:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:68:13-56
+activity#cn.fmitv.tvbox.ui.activity.PlayActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:72:9-76:94
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:74:13-47
+	android:supportsPictureInPicture
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:75:13-52
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:76:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:73:13-53
+activity#cn.fmitv.tvbox.ui.activity.DetailActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:77:9-82:94
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:79:13-47
+	android:launchMode
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:81:13-44
+	android:supportsPictureInPicture
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:80:13-52
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:82:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:78:13-55
+activity#cn.fmitv.tvbox.ui.activity.LivePlayActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:83:9-87:94
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:85:13-47
+	android:supportsPictureInPicture
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:86:13-52
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:87:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:84:13-57
+activity#cn.fmitv.tvbox.ui.activity.PushActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:88:9-91:94
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:90:13-47
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:91:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:89:13-53
+activity#cn.fmitv.tvbox.ui.activity.DriveActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:92:9-95:94
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:94:13-47
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:95:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:93:13-54
+activity#cn.fmitv.tvbox.ui.activity.SearchActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:96:9-100:94
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:99:13-47
+	android:windowSoftInputMode
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:98:13-54
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:100:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:97:13-55
+activity#cn.fmitv.tvbox.ui.activity.FastSearchActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:101:9-105:93
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:104:13-47
+	android:windowSoftInputMode
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:103:13-54
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:105:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:102:13-59
+activity#cn.fmitv.tvbox.ui.activity.AppsActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:106:9-109:94
+	android:screenOrientation
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:108:13-47
+	android:configChanges
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:109:13-91
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:107:13-53
+receiver#cn.fmitv.tvbox.receiver.SearchReceiver
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:111:9-116:20
+	android:exported
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:112:13-36
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:111:19-58
+intent-filter#action:name:android.content.movie.search.Action
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:113:13-115:29
+action#android.content.movie.search.Action
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:114:17-78
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:114:25-75
+receiver#cn.fmitv.tvbox.receiver.DetailReceiver
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:117:9-122:20
+	android:exported
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:118:13-36
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:117:19-58
+intent-filter#action:name:android.content.movie.detail.Action
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:119:13-121:29
+action#android.content.movie.detail.Action
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:120:17-78
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:120:25-75
+receiver#cn.fmitv.tvbox.receiver.CustomWebReceiver
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:123:9-128:20
+	android:exported
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:124:13-36
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:123:19-61
+intent-filter#action:name:android.content.movie.custom.web.Action
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:125:13-127:29
+action#android.content.movie.custom.web.Action
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:126:17-82
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:126:25-79
+provider#androidx.core.content.FileProvider
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:130:9-138:20
+	android:grantUriPermissions
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:134:13-47
+	android:authorities
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:132:13-58
+	android:exported
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:133:13-37
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:131:13-62
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:135:13-137:54
+	android:resource
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:137:17-51
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:136:17-67
+meta-data#design_width_in_dp
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:140:9-142:36
+	android:value
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:142:13-33
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:141:13-46
+meta-data#design_height_in_dp
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:143:9-145:35
+	android:value
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:145:13-32
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:144:13-47
+meta-data#xwalk_enable_download_mode
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:147:9-149:38
+	android:value
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:149:13-35
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:148:13-54
+meta-data#xwalk_verify
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:150:9-152:39
+	android:value
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:152:13-36
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:151:13-40
+uses-sdk
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:databinding-adapters:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\f2ca9b8998e84506e10bc5bbd5b81062\transformed\databinding-adapters-8.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-adapters:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\f2ca9b8998e84506e10bc5bbd5b81062\transformed\databinding-adapters-8.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-ktx:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\37c71b9aa6ce4407523adfe5dab07213\transformed\jetified-databinding-ktx-8.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-ktx:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\37c71b9aa6ce4407523adfe5dab07213\transformed\jetified-databinding-ktx-8.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-runtime:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\22855746f60af18f7ae44eb767dab960\transformed\databinding-runtime-8.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-runtime:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\22855746f60af18f7ae44eb767dab960\transformed\databinding-runtime-8.0.0\AndroidManifest.xml:5:5-44
+MERGED from [org.conscrypt:conscrypt-android:2.5.2] C:\Users\Hoe\.gradle\caches\transforms-3\e2d5130c747f2b6c5d93ba396729dbd6\transformed\jetified-conscrypt-android-2.5.2\AndroidManifest.xml:7:5-9:41
+MERGED from [org.conscrypt:conscrypt-android:2.5.2] C:\Users\Hoe\.gradle\caches\transforms-3\e2d5130c747f2b6c5d93ba396729dbd6\transformed\jetified-conscrypt-android-2.5.2\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\7f655312c5adbb25e93a12686107e54d\transformed\material-1.4.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\7f655312c5adbb25e93a12686107e54d\transformed\material-1.4.0\AndroidManifest.xml:20:5-44
+MERGED from [com.kingja.loadsir:loadsir:1.3.8] C:\Users\Hoe\.gradle\caches\transforms-3\5bde0101d1a0c3c50769b49f197aa2cd\transformed\jetified-loadsir-1.3.8\AndroidManifest.xml:7:5-9:41
+MERGED from [com.kingja.loadsir:loadsir:1.3.8] C:\Users\Hoe\.gradle\caches\transforms-3\5bde0101d1a0c3c50769b49f197aa2cd\transformed\jetified-loadsir-1.3.8\AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Hoe\.gradle\caches\transforms-3\41f666fb5ee8b58573c3913f0d3ffc21\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Hoe\.gradle\caches\transforms-3\41f666fb5ee8b58573c3913f0d3ffc21\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:7:5-44
+MERGED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:7:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Hoe\.gradle\caches\transforms-3\55312734cc0f64884a3b0a7e5af4cd93\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Hoe\.gradle\caches\transforms-3\55312734cc0f64884a3b0a7e5af4cd93\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Hoe\.gradle\caches\transforms-3\495f6fe4d579b1279824523983beb645\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Hoe\.gradle\caches\transforms-3\495f6fe4d579b1279824523983beb645\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\8f1313c3b6ec8b1e199066ea192151b0\transformed\jetified-lifecycle-runtime-ktx-2.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\8f1313c3b6ec8b1e199066ea192151b0\transformed\jetified-lifecycle-runtime-ktx-2.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-extensions:2.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\a48076c3af48599ccee974799d507679\transformed\lifecycle-extensions-2.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-extensions:2.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\a48076c3af48599ccee974799d507679\transformed\lifecycle-extensions-2.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\Hoe\.gradle\caches\transforms-3\3b596da150b878d7e838353904c904e2\transformed\jetified-glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\Hoe\.gradle\caches\transforms-3\3b596da150b878d7e838353904c904e2\transformed\jetified-glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.owen:tv-recyclerview:3.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\6b31a32cdfa23f1f7aff5e0ca27b3618\transformed\jetified-tv-recyclerview-3.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.owen:tv-recyclerview:3.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\6b31a32cdfa23f1f7aff5e0ca27b3618\transformed\jetified-tv-recyclerview-3.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.alibaba.android:vlayout:1.2.37] C:\Users\Hoe\.gradle\caches\transforms-3\517081eef36285850b1f865f7cf5387a\transformed\jetified-vlayout-1.2.37\AndroidManifest.xml:31:5-33:41
+MERGED from [com.alibaba.android:vlayout:1.2.37] C:\Users\Hoe\.gradle\caches\transforms-3\517081eef36285850b1f865f7cf5387a\transformed\jetified-vlayout-1.2.37\AndroidManifest.xml:31:5-33:41
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Hoe\.gradle\caches\transforms-3\913b2c12017a9245fbf393eb5f06e9fb\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Hoe\.gradle\caches\transforms-3\913b2c12017a9245fbf393eb5f06e9fb\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Hoe\.gradle\caches\transforms-3\66ff672102f07db36abcc36af8f997be\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Hoe\.gradle\caches\transforms-3\66ff672102f07db36abcc36af8f997be\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\73447672e14a9ac595545c94ccc9d10b\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\73447672e14a9ac595545c94ccc9d10b\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Hoe\.gradle\caches\transforms-3\e5772e82421c1a160bc50860daedc98d\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Hoe\.gradle\caches\transforms-3\e5772e82421c1a160bc50860daedc98d\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.6.0] C:\Users\Hoe\.gradle\caches\transforms-3\2d02e35941854731e886c97dc7a995b5\transformed\jetified-activity-1.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.6.0] C:\Users\Hoe\.gradle\caches\transforms-3\2d02e35941854731e886c97dc7a995b5\transformed\jetified-activity-1.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\92e7fcefa5a34c374ca5a4bf369d424b\transformed\jetified-lifecycle-viewmodel-savedstate-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\92e7fcefa5a34c374ca5a4bf369d424b\transformed\jetified-lifecycle-viewmodel-savedstate-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\aeeecc8457fd9d6b604bef1f0c0fe1f8\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\aeeecc8457fd9d6b604bef1f0c0fe1f8\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\64c498425c8ba4f6caeaafc4324e6688\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\64c498425c8ba4f6caeaafc4324e6688\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\8fbc0464a1fcc64714271cfff3c309a8\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\8fbc0464a1fcc64714271cfff3c309a8\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\1a622273ead8edf3424ebadacc1e3103\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\1a622273ead8edf3424ebadacc1e3103\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\e856ed8a4c1e2ef0985a278907767c2d\transformed\lifecycle-viewmodel-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\e856ed8a4c1e2ef0985a278907767c2d\transformed\lifecycle-viewmodel-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\48983c6c723ef31e25dccc0e0a4e5954\transformed\jetified-savedstate-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\48983c6c723ef31e25dccc0e0a4e5954\transformed\jetified-savedstate-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\bad292828f10805cbc21db9810325d1e\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\bad292828f10805cbc21db9810325d1e\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.room:room-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0416bdc4e3e91a0dbd8dc26e262afe6d\transformed\room-runtime-2.5.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0416bdc4e3e91a0dbd8dc26e262afe6d\transformed\room-runtime-2.5.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.3.1] C:\Users\Hoe\.gradle\caches\transforms-3\593cf415ade67e1af969b1d7934ccef0\transformed\sqlite-framework-2.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.3.1] C:\Users\Hoe\.gradle\caches\transforms-3\593cf415ade67e1af969b1d7934ccef0\transformed\sqlite-framework-2.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.3.1] C:\Users\Hoe\.gradle\caches\transforms-3\45deda8d0c740e66d2bbafb3846e10ef\transformed\sqlite-2.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.3.1] C:\Users\Hoe\.gradle\caches\transforms-3\45deda8d0c740e66d2bbafb3846e10ef\transformed\sqlite-2.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource-rtmp:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\9e42c8af7cabfbcbaaff45e4cc09b444\transformed\jetified-media3-datasource-rtmp-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-datasource-rtmp:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\9e42c8af7cabfbcbaaff45e4cc09b444\transformed\jetified-media3-datasource-rtmp-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-extractor:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\2c576a67eeb1257afa1d70e17c2b29cb\transformed\jetified-media3-extractor-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-extractor:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\2c576a67eeb1257afa1d70e17c2b29cb\transformed\jetified-media3-extractor-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-container:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\1f9ba74a138efed71685003f87023b44\transformed\jetified-media3-container-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-container:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\1f9ba74a138efed71685003f87023b44\transformed\jetified-media3-container-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-datasource:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\79456e38a897d9b0d08213cc865f7925\transformed\jetified-media3-datasource-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-datasource:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\79456e38a897d9b0d08213cc865f7925\transformed\jetified-media3-datasource-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-decoder:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\e698adab07a7347aa49fbe0ea3b8bfc3\transformed\jetified-media3-decoder-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-decoder:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\e698adab07a7347aa49fbe0ea3b8bfc3\transformed\jetified-media3-decoder-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-database:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\5434672a404847bab7d48be67d18336c\transformed\jetified-media3-database-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-database:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\5434672a404847bab7d48be67d18336c\transformed\jetified-media3-database-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-common:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\c034ca3ffc90308ac757c5127ce24c3b\transformed\jetified-media3-common-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-common:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\c034ca3ffc90308ac757c5127ce24c3b\transformed\jetified-media3-common-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-exoplayer-dash:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\bafb5975af88bcff20cd8326c631907b\transformed\jetified-media3-exoplayer-dash-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-exoplayer-dash:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\bafb5975af88bcff20cd8326c631907b\transformed\jetified-media3-exoplayer-dash-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-exoplayer-hls:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\fa87ad78241399ec208d03ad5e097cd3\transformed\jetified-media3-exoplayer-hls-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-exoplayer-hls:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\fa87ad78241399ec208d03ad5e097cd3\transformed\jetified-media3-exoplayer-hls-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-exoplayer-rtsp:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\66b761cb22b6918e52d001e9409f5e7d\transformed\jetified-media3-exoplayer-rtsp-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-exoplayer-rtsp:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\66b761cb22b6918e52d001e9409f5e7d\transformed\jetified-media3-exoplayer-rtsp-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-exoplayer:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\084c44342d0ecf2cf24b2fb6e99f3562\transformed\jetified-media3-exoplayer-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media3:media3-exoplayer:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\084c44342d0ecf2cf24b2fb6e99f3562\transformed\jetified-media3-exoplayer-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.databinding:viewbinding:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\33c12de2e3cef2fbd0f517a345ef194f\transformed\jetified-viewbinding-8.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\33c12de2e3cef2fbd0f517a345ef194f\transformed\jetified-viewbinding-8.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\1fa09ee607a91421d7020b102a79c9fc\transformed\jetified-lifecycle-service-2.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-service:2.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\1fa09ee607a91421d7020b102a79c9fc\transformed\jetified-lifecycle-service-2.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\8e7d6f9c2ad745942b4f700c499fb9bb\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\8e7d6f9c2ad745942b4f700c499fb9bb\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\0d6a8e86ecc9a73b5a313a6ce1665202\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\0d6a8e86ecc9a73b5a313a6ce1665202\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\c054247befaa27079c056227eaca2b23\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\c054247befaa27079c056227eaca2b23\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\48953a60982ce104112f6d05e29b7c03\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\48953a60982ce104112f6d05e29b7c03\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\0d6e7a25a6f76ae8c0482b72334b2770\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\0d6e7a25a6f76ae8c0482b72334b2770\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\c89336cd5eb26a38524c1368e051f22c\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\c89336cd5eb26a38524c1368e051f22c\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\57ac3ec5d01e2781d2fd4ef1910fa2f1\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\57ac3ec5d01e2781d2fd4ef1910fa2f1\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\0ad941c3bcb810df811d1bbd79a47496\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\0ad941c3bcb810df811d1bbd79a47496\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\0de690a31ba025d736d8103fe042f77c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\0de690a31ba025d736d8103fe042f77c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\667da96861da60ee5aa312b7363920df\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\667da96861da60ee5aa312b7363920df\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\f65f081329dbfae74b466100c9860ee4\transformed\media-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\f65f081329dbfae74b466100c9860ee4\transformed\media-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\3551d602054b8c1f2837479bd6af70e2\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\3551d602054b8c1f2837479bd6af70e2\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\0edc0d82dd5ca0ef17d96f63324e3abb\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\0edc0d82dd5ca0ef17d96f63324e3abb\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Hoe\.gradle\caches\transforms-3\b5347feb453e804961a927a5ae0bab6a\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Hoe\.gradle\caches\transforms-3\b5347feb453e804961a927a5ae0bab6a\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0a633326b6179905f99d46acf17571c2\transformed\lifecycle-runtime-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0a633326b6179905f99d46acf17571c2\transformed\lifecycle-runtime-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\500a5c1273dc8080fef9c9becf693251\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\500a5c1273dc8080fef9c9becf693251\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\33021b53baae6e558530d452e1eaf19d\transformed\lifecycle-livedata-2.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.4.0] C:\Users\Hoe\.gradle\caches\transforms-3\33021b53baae6e558530d452e1eaf19d\transformed\lifecycle-livedata-2.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\42f606979d85db1b92bdc58ac2750d5b\transformed\lifecycle-livedata-core-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\42f606979d85db1b92bdc58ac2750d5b\transformed\lifecycle-livedata-core-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\9b22e38400c9691b5d3ace80da5d2e9f\transformed\core-runtime-2.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\Hoe\.gradle\caches\transforms-3\9b22e38400c9691b5d3ace80da5d2e9f\transformed\core-runtime-2.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\c3c5b0a098f7df8032bd01f16d1003f0\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\c3c5b0a098f7df8032bd01f16d1003f0\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\Hoe\.gradle\caches\transforms-3\469449c8220ed32660b06ab85bf61db0\transformed\jetified-gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\Hoe\.gradle\caches\transforms-3\469449c8220ed32660b06ab85bf61db0\transformed\jetified-gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\Hoe\.gradle\caches\transforms-3\2fef47346417d4c0a08a80cca0c64df2\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\Hoe\.gradle\caches\transforms-3\2fef47346417d4c0a08a80cca0c64df2\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f34b13c23c9b0fad233ac19efce7fc17\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f34b13c23c9b0fad233ac19efce7fc17\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\2239491e4c000a833da5b1aad9657acf\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\2239491e4c000a833da5b1aad9657acf\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\d99c6809174e6a0f1912cdfd62582a9a\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\d99c6809174e6a0f1912cdfd62582a9a\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\4cbb1f8961ba69f0ae26dc1a3f8f85b1\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\4cbb1f8961ba69f0ae26dc1a3f8f85b1\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\f0f6bf3bf8ecec98ce098c661838f80e\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\f0f6bf3bf8ecec98ce098c661838f80e\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\37e8932930271c1caf7b7009510a638e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\37e8932930271c1caf7b7009510a638e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\a8433e43d2d9c93d9242e2d29af6b749\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Hoe\.gradle\caches\transforms-3\a8433e43d2d9c93d9242e2d29af6b749\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [io.github.inflationx:calligraphy3:3.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f0a6188c06bfb887f52df47b589b49a8\transformed\jetified-calligraphy3-3.1.1\AndroidManifest.xml:7:5-9:41
+MERGED from [io.github.inflationx:calligraphy3:3.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f0a6188c06bfb887f52df47b589b49a8\transformed\jetified-calligraphy3-3.1.1\AndroidManifest.xml:7:5-9:41
+MERGED from [io.github.inflationx:viewpump:2.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\7ad2de18a779d964f7e97844a29b19ea\transformed\jetified-viewpump-2.1.1\AndroidManifest.xml:5:5-44
+MERGED from [io.github.inflationx:viewpump:2.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\7ad2de18a779d964f7e97844a29b19ea\transformed\jetified-viewpump-2.1.1\AndroidManifest.xml:5:5-44
+MERGED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:22:5-24:41
+MERGED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:22:5-24:41
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Hoe\.gradle\caches\transforms-3\49193f0a61c2f60c0ed2c4148e16420d\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Hoe\.gradle\caches\transforms-3\49193f0a61c2f60c0ed2c4148e16420d\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [com.github.thegrizzlylabs:sardine-android:0.8] C:\Users\Hoe\.gradle\caches\transforms-3\3b4bf4402adecff285477f5684062a18\transformed\jetified-sardine-android-0.8\AndroidManifest.xml:5:5-44
+MERGED from [com.github.thegrizzlylabs:sardine-android:0.8] C:\Users\Hoe\.gradle\caches\transforms-3\3b4bf4402adecff285477f5684062a18\transformed\jetified-sardine-android-0.8\AndroidManifest.xml:5:5-44
+MERGED from [:quickjs] C:\Users\Hoe\StudioProjects\FMITV_Box\quickjs\build\intermediates\merged_manifest\release\AndroidManifest.xml:5:5-44
+MERGED from [:quickjs] C:\Users\Hoe\StudioProjects\FMITV_Box\quickjs\build\intermediates\merged_manifest\release\AndroidManifest.xml:5:5-44
+MERGED from [com.github.alidili:FlowLayout:v1.5] C:\Users\Hoe\.gradle\caches\transforms-3\3bd9242b25e6cc03ed62f6a18f584a33\transformed\jetified-FlowLayout-v1.5\AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.alidili:FlowLayout:v1.5] C:\Users\Hoe\.gradle\caches\transforms-3\3bd9242b25e6cc03ed62f6a18f584a33\transformed\jetified-FlowLayout-v1.5\AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.multidex:multidex:2.0.1] C:\Users\Hoe\.gradle\caches\transforms-3\7e809b5f5fd576197297903043512619\transformed\multidex-2.0.1\AndroidManifest.xml:20:5-43
+MERGED from [androidx.multidex:multidex:2.0.1] C:\Users\Hoe\.gradle\caches\transforms-3\7e809b5f5fd576197297903043512619\transformed\multidex-2.0.1\AndroidManifest.xml:20:5-43
+MERGED from [com.github.CymChad:BaseRecyclerViewAdapterHelper:2.9.49-androidx] C:\Users\Hoe\.gradle\caches\transforms-3\8d61991eeace42821f675c730c4a500e\transformed\jetified-BaseRecyclerViewAdapterHelper-2.9.49-androidx\AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.CymChad:BaseRecyclerViewAdapterHelper:2.9.49-androidx] C:\Users\Hoe\.gradle\caches\transforms-3\8d61991eeace42821f675c730c4a500e\transformed\jetified-BaseRecyclerViewAdapterHelper-2.9.49-androidx\AndroidManifest.xml:7:5-9:41
+MERGED from [com.orhanobut:hawk:2.0.1] C:\Users\Hoe\.gradle\caches\transforms-3\d96504a8fe9c9cbf5171c21d70e5a014\transformed\jetified-hawk-2.0.1\AndroidManifest.xml:6:5-44
+MERGED from [com.orhanobut:hawk:2.0.1] C:\Users\Hoe\.gradle\caches\transforms-3\d96504a8fe9c9cbf5171c21d70e5a014\transformed\jetified-hawk-2.0.1\AndroidManifest.xml:6:5-44
+MERGED from [me.jessyan:autosize:1.2.1] C:\Users\Hoe\.gradle\caches\transforms-3\89a2fcc39357edeef90855f63b100c13\transformed\jetified-autosize-1.2.1\AndroidManifest.xml:7:5-9:41
+MERGED from [me.jessyan:autosize:1.2.1] C:\Users\Hoe\.gradle\caches\transforms-3\89a2fcc39357edeef90855f63b100c13\transformed\jetified-autosize-1.2.1\AndroidManifest.xml:7:5-9:41
+MERGED from [org.greenrobot:eventbus:3.3.1] C:\Users\Hoe\.gradle\caches\transforms-3\ce681af3425a78996c478f89c0d90bf6\transformed\jetified-eventbus-3.3.1\AndroidManifest.xml:5:5-7:41
+MERGED from [org.greenrobot:eventbus:3.3.1] C:\Users\Hoe\.gradle\caches\transforms-3\ce681af3425a78996c478f89c0d90bf6\transformed\jetified-eventbus-3.3.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.aliyun.sdk.android:AliyunPlayer:5.5.1.0-full] C:\Users\Hoe\.gradle\caches\transforms-3\45cfc3e94be514e527dcd1bd4b21dc09\transformed\jetified-AliyunPlayer-5.5.1.0-full\AndroidManifest.xml:7:5-9:41
+MERGED from [com.aliyun.sdk.android:AliyunPlayer:5.5.1.0-full] C:\Users\Hoe\.gradle\caches\transforms-3\45cfc3e94be514e527dcd1bd4b21dc09\transformed\jetified-AliyunPlayer-5.5.1.0-full\AndroidManifest.xml:7:5-9:41
+MERGED from [com.alivc.conan:AlivcConan:0.9.5] C:\Users\Hoe\.gradle\caches\transforms-3\9e0c9bca9b3e594ac0a36af15a7ffb36\transformed\jetified-AlivcConan-0.9.5\AndroidManifest.xml:7:5-9:41
+MERGED from [com.alivc.conan:AlivcConan:0.9.5] C:\Users\Hoe\.gradle\caches\transforms-3\9e0c9bca9b3e594ac0a36af15a7ffb36\transformed\jetified-AlivcConan-0.9.5\AndroidManifest.xml:7:5-9:41
+MERGED from [xyz.doikki.android.dkplayer:dkplayer-ui:3.3.7] C:\Users\Hoe\.gradle\caches\transforms-3\23e34504260b8006f6a90d7c636a2035\transformed\jetified-dkplayer-ui-3.3.7\AndroidManifest.xml:5:5-7:41
+MERGED from [xyz.doikki.android.dkplayer:dkplayer-ui:3.3.7] C:\Users\Hoe\.gradle\caches\transforms-3\23e34504260b8006f6a90d7c636a2035\transformed\jetified-dkplayer-ui-3.3.7\AndroidManifest.xml:5:5-7:41
+MERGED from [xyz.doikki.android.dkplayer:videocache:3.3.7] C:\Users\Hoe\.gradle\caches\transforms-3\861a18e27bab4a8cf5c43353420458c2\transformed\jetified-videocache-3.3.7\AndroidManifest.xml:5:5-7:41
+MERGED from [xyz.doikki.android.dkplayer:videocache:3.3.7] C:\Users\Hoe\.gradle\caches\transforms-3\861a18e27bab4a8cf5c43353420458c2\transformed\jetified-videocache-3.3.7\AndroidManifest.xml:5:5-7:41
+MERGED from [org.xwalk:xwalk_shared_library:23.53.589.4] C:\Users\Hoe\.gradle\caches\transforms-3\7b7c949e7384ba7deb3999638ea1fe92\transformed\jetified-xwalk_shared_library-23.53.589.4\AndroidManifest.xml:6:5-8:41
+MERGED from [org.xwalk:xwalk_shared_library:23.53.589.4] C:\Users\Hoe\.gradle\caches\transforms-3\7b7c949e7384ba7deb3999638ea1fe92\transformed\jetified-xwalk_shared_library-23.53.589.4\AndroidManifest.xml:6:5-8:41
+MERGED from [com.github.hedzr:android-file-chooser:v1.2.0-final] C:\Users\Hoe\.gradle\caches\transforms-3\7175dfdf00a09b134163e6e37d2af979\transformed\jetified-android-file-chooser-v1.2.0-final\AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.hedzr:android-file-chooser:v1.2.0-final] C:\Users\Hoe\.gradle\caches\transforms-3\7175dfdf00a09b134163e6e37d2af979\transformed\jetified-android-file-chooser-v1.2.0-final\AndroidManifest.xml:7:5-9:41
+MERGED from [com.facebook.conceal:conceal:1.1.3] C:\Users\Hoe\.gradle\caches\transforms-3\b8cdad3b64b7a60946a1442e12aeeebf\transformed\jetified-conceal-1.1.3\AndroidManifest.xml:12:5-14:41
+MERGED from [com.facebook.conceal:conceal:1.1.3] C:\Users\Hoe\.gradle\caches\transforms-3\b8cdad3b64b7a60946a1442e12aeeebf\transformed\jetified-conceal-1.1.3\AndroidManifest.xml:12:5-14:41
+MERGED from [io.antmedia:rtmp-client:3.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\819ca74be1a418d5b1e3dfd1c6ed45be\transformed\jetified-rtmp-client-3.2.0\AndroidManifest.xml:5:5-7:41
+MERGED from [io.antmedia:rtmp-client:3.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\819ca74be1a418d5b1e3dfd1c6ed45be\transformed\jetified-rtmp-client-3.2.0\AndroidManifest.xml:5:5-7:41
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml
+action#cn.fmitv.tvbox.ui.activity.AppsActivity
+ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:30:13-64
+	android:name
+		ADDED from C:\Users\Hoe\StudioProjects\FMITV_Box\app\src\main\AndroidManifest.xml:30:21-61
+activity#com.blankj.utilcode.util.UtilsTransActivity4MainProcess
+ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:10:9-14:75
+	android:windowSoftInputMode
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:14:13-72
+	android:configChanges
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:12:13-74
+	android:theme
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:13:13-55
+	android:name
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:11:13-83
+activity#com.blankj.utilcode.util.UtilsTransActivity
+ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:15:9-20:75
+	android:multiprocess
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:18:13-40
+	android:windowSoftInputMode
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:20:13-72
+	android:configChanges
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:17:13-74
+	android:theme
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:19:13-55
+	android:name
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:16:13-71
+provider#com.blankj.utilcode.util.UtilsFileProvider
+ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:22:9-30:20
+	android:grantUriPermissions
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:26:13-47
+	android:authorities
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:24:13-73
+	android:exported
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:23:13-70
+service#com.blankj.utilcode.util.MessengerUtils$ServerService
+ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:32:9-38:19
+	android:exported
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:33:13-81
+intent-filter#action:name:${applicationId}.messenger
+ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:35:13-37:29
+intent-filter#action:name:cn.fmitv.tvbox.messenger
+ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:35:13-37:29
+action#${applicationId}.messenger
+ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:36:25-66
+action#cn.fmitv.tvbox.messenger
+ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.blankj:utilcodex:1.31.0] C:\Users\Hoe\.gradle\caches\transforms-3\c35ea5b74826d068df34e236dda41ac2\transformed\jetified-utilcodex-1.31.0\AndroidManifest.xml:36:25-66
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0416bdc4e3e91a0dbd8dc26e262afe6d\transformed\room-runtime-2.5.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0416bdc4e3e91a0dbd8dc26e262afe6d\transformed\room-runtime-2.5.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0416bdc4e3e91a0dbd8dc26e262afe6d\transformed\room-runtime-2.5.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0416bdc4e3e91a0dbd8dc26e262afe6d\transformed\room-runtime-2.5.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.5.1] C:\Users\Hoe\.gradle\caches\transforms-3\0416bdc4e3e91a0dbd8dc26e262afe6d\transformed\room-runtime-2.5.1\AndroidManifest.xml:25:13-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Hoe\.gradle\caches\transforms-3\b5347feb453e804961a927a5ae0bab6a\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Hoe\.gradle\caches\transforms-3\b5347feb453e804961a927a5ae0bab6a\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f34b13c23c9b0fad233ac19efce7fc17\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hoe\.gradle\caches\transforms-3\f34b13c23c9b0fad233ac19efce7fc17\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Hoe\.gradle\caches\transforms-3\84a3adbc1fdf72f313f462aa82594999\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+permission#cn.fmitv.tvbox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+uses-permission#cn.fmitv.tvbox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Hoe\.gradle\caches\transforms-3\c925e47a3ba83cb320148fd4000dab98\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Hoe\.gradle\caches\transforms-3\b5347feb453e804961a927a5ae0bab6a\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Hoe\.gradle\caches\transforms-3\b5347feb453e804961a927a5ae0bab6a\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Hoe\.gradle\caches\transforms-3\b5347feb453e804961a927a5ae0bab6a\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+uses-permission#android.permission.MOUNT_UNMOUNT_FILESYSTEMS
+ADDED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:29:5-84
+	android:name
+		ADDED from [com.lzy.net:okgo:3.0.4] C:\Users\Hoe\.gradle\caches\transforms-3\1177db0083561fc5eec1fad143b02166\transformed\jetified-okgo-3.0.4\AndroidManifest.xml:29:22-81
+provider#me.jessyan.autosize.InitProvider
+ADDED from [me.jessyan:autosize:1.2.1] C:\Users\Hoe\.gradle\caches\transforms-3\89a2fcc39357edeef90855f63b100c13\transformed\jetified-autosize-1.2.1\AndroidManifest.xml:12:9-16:43
+	android:authorities
+		ADDED from [me.jessyan:autosize:1.2.1] C:\Users\Hoe\.gradle\caches\transforms-3\89a2fcc39357edeef90855f63b100c13\transformed\jetified-autosize-1.2.1\AndroidManifest.xml:14:13-74
+	android:multiprocess
+		ADDED from [me.jessyan:autosize:1.2.1] C:\Users\Hoe\.gradle\caches\transforms-3\89a2fcc39357edeef90855f63b100c13\transformed\jetified-autosize-1.2.1\AndroidManifest.xml:16:13-40
+	android:exported
+		ADDED from [me.jessyan:autosize:1.2.1] C:\Users\Hoe\.gradle\caches\transforms-3\89a2fcc39357edeef90855f63b100c13\transformed\jetified-autosize-1.2.1\AndroidManifest.xml:15:13-37
+	android:name
+		ADDED from [me.jessyan:autosize:1.2.1] C:\Users\Hoe\.gradle\caches\transforms-3\89a2fcc39357edeef90855f63b100c13\transformed\jetified-autosize-1.2.1\AndroidManifest.xml:13:13-60
+activity#com.obsez.android.lib.filechooser.permissions.PermissionActivity
+ADDED from [com.github.hedzr:android-file-chooser:v1.2.0-final] C:\Users\Hoe\.gradle\caches\transforms-3\7175dfdf00a09b134163e6e37d2af979\transformed\jetified-android-file-chooser-v1.2.0-final\AndroidManifest.xml:12:9-15:56
+	android:label
+		ADDED from [com.github.hedzr:android-file-chooser:v1.2.0-final] C:\Users\Hoe\.gradle\caches\transforms-3\7175dfdf00a09b134163e6e37d2af979\transformed\jetified-android-file-chooser-v1.2.0-final\AndroidManifest.xml:14:13-29
+	android:theme
+		ADDED from [com.github.hedzr:android-file-chooser:v1.2.0-final] C:\Users\Hoe\.gradle\caches\transforms-3\7175dfdf00a09b134163e6e37d2af979\transformed\jetified-android-file-chooser-v1.2.0-final\AndroidManifest.xml:15:13-53
+	android:name
+		ADDED from [com.github.hedzr:android-file-chooser:v1.2.0-final] C:\Users\Hoe\.gradle\caches\transforms-3\7175dfdf00a09b134163e6e37d2af979\transformed\jetified-android-file-chooser-v1.2.0-final\AndroidManifest.xml:13:13-92

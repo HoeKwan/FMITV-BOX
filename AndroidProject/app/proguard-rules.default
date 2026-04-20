@@ -1,0 +1,14 @@
+# Please add these rules to your existing keep rules in order to suppress warnings.
+# This is generated automatically by the Android Gradle plugin.
+-keep class com.android.org.conscrypt.SSLParametersImpl
+-keep class java.awt.Color
+-keep class java.awt.Font
+-keep class javax.swing.plaf.FontUIResource
+-keep class okhttp3.internal.http.StatusLine$Companion
+-keep class org.apache.harmony.xnet.provider.jsse.SSLParametersImpl
+-dontwarn com.android.org.conscrypt.SSLParametersImpl
+-dontwarn java.awt.Color
+-dontwarn java.awt.Font
+-dontwarn javax.swing.plaf.FontUIResource
+-dontwarn okhttp3.internal.http.StatusLine$Companion
+-dontwarn org.apache.harmony.xnet.provider.jsse.SSLParametersImpl

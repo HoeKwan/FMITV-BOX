@@ -1,0 +1,179 @@
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+apply plugin: 'kotlin-kapt'
+apply plugin: 'stringfog'
+
+import com.github.megatronking.stringfog.plugin.kg.RandomKeyGenerator
+import com.github.megatronking.stringfog.plugin.StringFogMode
+
+def static buildTime() {
+    return new Date().format("yyyyMMdd_HHmm", TimeZone.getTimeZone("GMT+08:00"))
+}
+
+stringfog {
+    // 必要：加解密库的实现类路径，需和上面配置的加解密算法库一致。
+    implementation 'com.github.megatronking.stringfog.xor.StringFogImpl'
+    // 可选：StringFog会自动尝试获取packageName，如果遇到获取失败的情况，可以显式地指定。
+    packageName 'com.github.megatronking.stringfog.app'
+    // 可选：加密开关，默认开启。
+    enable false
+    // 可选：指定需加密的代码包路径，可配置多个，未指定将默认全部加密。
+    fogPackages = ['cn.fmitv.tvbox']
+    // 可选（3.0版本新增）：指定密钥生成器，默认使用长度8的随机密钥（每个字符串均有不同随机密钥）,
+    // 也可以指定一个固定的密钥：HardCodeKeyGenerator("This is a key")
+    kg new RandomKeyGenerator()
+    // 可选（4.0版本新增）：用于控制字符串加密后在字节码中的存在形式, 默认为base64，
+    // 也可以使用text或者bytes
+    mode StringFogMode.base64
+}
+
+android {
+    namespace 'cn.fmitv.tvbox'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'cn.fmitv.tvbox'
+        minSdkVersion 21
+        targetSdkVersion 30
+        versionCode 15
+        versionName "1.5"
+        multiDexEnabled true
+        //设置room的Schema的位置
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = ["room.schemaLocation": "$projectDir/schemas".toString()]
+            }
+        }
+    }
+
+    packagingOptions {
+        exclude 'META-INF/DEPENDENCIES'
+    }
+
+    signingConfigs {
+        fmitv {
+            storeFile file("keystore/fmitv.jks")
+            storePassword "fmitvkey"
+            keyAlias "fmitv"
+            keyPassword "fmitvkey"
+        }
+    }
+
+    buildTypes {        
+        release {
+            minifyEnabled false
+            ndk {
+                //noinspection ChromeOsAbiSupport
+                abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86_64'
+            }
+            signingConfig signingConfigs.fmitv
+        }
+        debug {
+            minifyEnabled false
+            ndk {
+                //noinspection ChromeOsAbiSupport
+                abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86', 'x86_64'
+            }
+            signingConfig signingConfigs.fmitv
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+    
+    buildFeatures {
+        buildConfig = true
+        dataBinding = true
+    }
+    buildToolsVersion '34.0.0'
+}
+
+dependencies {
+    constraints {
+        implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0") {
+            because("kotlin-stdlib-jdk7 is now a part of kotlin-stdlib")
+        }
+        implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0") {
+            because("kotlin-stdlib-jdk8 is now a part of kotlin-stdlib")
+        }
+    }
+    api fileTree(dir: "libs", include: ['*.jar', '*.aar'])
+    implementation 'org.conscrypt:conscrypt-android:2.5.2'
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
+    // for WebDAV
+    implementation('com.github.thegrizzlylabs:sardine-android:0.8') {
+        exclude group: 'com.squareup.okhttp3'
+    }
+    // xor加解密库，stringfog中的implementation需依赖此库
+    implementation 'com.github.megatronking.stringfog:xor:5.0.0'
+    implementation 'com.github.NanoHttpd.nanohttpd:nanohttpd:nanohttpd-project-2.3.1'
+    implementation 'com.github.NanoHttpd.nanohttpd:nanohttpd:nanohttpd-websocket-2.3.1'
+    implementation 'com.google.zxing:core:3.5.1'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.lifecycle:lifecycle-extensions:2.2.0'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'com.google.android.material:material:1.4.0'
+    implementation project(path: ':quickjs')
+
+    kapt 'androidx.room:room-compiler:2.5.1'
+    implementation 'com.github.alidili:FlowLayout:v1.5'
+    implementation 'androidx.room:room-runtime:2.5.1'
+    implementation 'androidx.multidex:multidex:2.0.1'
+    implementation 'com.squareup.okhttp3:okhttp:3.12.11'
+    implementation 'com.squareup.okio:okio:3.3.0'
+    implementation 'com.github.CymChad:BaseRecyclerViewAdapterHelper:2.9.49-androidx'
+    implementation 'com.kingja.loadsir:loadsir:1.3.8'
+    implementation 'com.google.code.gson:gson:2.10.1'
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+    kapt 'com.github.bumptech.glide:compiler:4.16.0'
+    implementation 'me.jessyan:autosize:1.2.1'
+    implementation('com.thoughtworks.xstream:xstream:1.4.20') {
+        exclude group: 'xmlpull', module: 'xmlpull'
+    }
+    implementation 'org.greenrobot:eventbus:3.3.1'
+    implementation 'com.orhanobut:hawk:2.0.1'
+    implementation 'net.sourceforge.streamsupport:android-retrofuture:1.7.4'
+    implementation 'androidx.annotation:annotation:1.6.0'
+    implementation "androidx.media3:media3-exoplayer:1.1.1"
+    implementation "androidx.media3:media3-exoplayer-dash:1.1.1"
+    implementation "androidx.media3:media3-exoplayer-hls:1.1.1"
+    implementation "androidx.media3:media3-exoplayer-rtsp:1.1.1"
+    implementation "androidx.media3:media3-datasource-rtmp:1.1.1"
+
+    implementation "com.aliyun.sdk.android:AliyunPlayer:5.5.1.0-full"
+    implementation 'com.alivc.conan:AlivcConan:0.9.5'
+    implementation 'xyz.doikki.android.dkplayer:dkplayer-ui:3.3.7'
+    implementation 'xyz.doikki.android.dkplayer:videocache:3.3.7'    
+
+    implementation('org.xwalk:xwalk_shared_library:23.53.589.4') {
+        exclude group: 'com.android.support'
+    }
+    implementation 'com.lzy.net:okgo:3.0.4'
+    implementation 'com.owen:tv-recyclerview:3.0.0'
+    implementation 'com.blankj:utilcodex:1.31.0'
+    implementation 'org.jsoup:jsoup:1.16.1'
+    implementation 'com.github.hedzr:android-file-chooser:v1.2.0-final'
+    implementation 'commons-io:commons-io:2.11.0'
+    implementation 'com.googlecode.juniversalchardet:juniversalchardet:1.0.3'
+    implementation 'org.apache.commons:commons-text:1.10.0'
+    implementation 'com.github.seven332:jcifs:1.3.19'
+    implementation 'org.conscrypt:conscrypt-android:2.5.2'
+    implementation 'io.github.inflationx:viewpump:2.1.1'
+    implementation 'io.github.inflationx:calligraphy3:3.1.1'
+    configurations {
+        all {
+            exclude group: 'xpp3', module: 'xpp3'
+        }
+    }
+}

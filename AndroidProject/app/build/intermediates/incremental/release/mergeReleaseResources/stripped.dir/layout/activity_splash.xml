@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginHorizontal="@dimen/vs_200">
+
+    <RelativeLayout
+        android:id="@+id/ivQRCodeView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/ivQRCode"
+            android:layout_width="@dimen/vs_300"
+            android:layout_height="@dimen/vs_300" />
+
+        <TextView
+            android:id="@+id/ivCodeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sp_scanCode"
+            android:layout_below="@id/ivQRCode"
+            android:layout_centerHorizontal="true"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="@dimen/ts_24"
+            android:layout_marginTop="@dimen/vs_10"
+            android:shadowColor="@color/color_000000_40"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="3" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/vs_70"
+        android:layout_toEndOf="@id/ivQRCodeView"
+        android:layout_centerVertical="true"
+        android:orientation="vertical"
+        android:layout_alignTop="@id/ivQRCodeView">
+
+        <TextView
+            android:id="@+id/loginText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/vs_20"
+            android:padding="@dimen/vs_20"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/ts_50"
+            android:maxLines="1"
+            android:shadowColor="@color/color_000000_60"
+            android:shadowDx="3"
+            android:shadowDy="3"
+            android:shadowRadius="3"
+            android:text="@string/app_name" />
+
+        <cn.fmitv.tvbox.ui.tv.widget.CustomEditText
+            android:id="@+id/username"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/vs_80"
+            android:layout_marginBottom="@dimen/vs_30"
+            android:padding="@dimen/vs_20"
+            android:imeOptions="actionNext"
+            android:background="@drawable/input_splash"
+            android:textColor="@android:color/white"
+            android:textColorHint="#99FFFFFF"
+            android:textSize="@dimen/ts_20"
+            android:maxLines="1"
+            android:shadowColor="@color/color_000000_60"
+            android:shadowDx="3"
+            android:shadowDy="3"
+            android:shadowRadius="3"
+            android:hint="@string/sp_username" />
+
+        <cn.fmitv.tvbox.ui.tv.widget.CustomEditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/vs_80"
+            android:layout_marginBottom="@dimen/vs_50"
+            android:padding="@dimen/vs_20"
+            android:inputType="textPassword"
+            android:imeOptions="actionDone"
+            android:background="@drawable/input_splash"
+            android:textColor="@android:color/white"
+            android:textColorHint="#99FFFFFF"
+            android:textSize="@dimen/ts_20"
+            android:maxLines="1"
+            android:shadowColor="@color/color_000000_60"
+            android:shadowDx="3"
+            android:shadowDy="3"
+            android:shadowRadius="3"
+            android:hint="@string/sp_password" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="@dimen/vs_20"
+                android:background="@drawable/button_splash"
+                android:focusable="true"
+                android:textColor="@android:color/white"
+                android:textSize="@dimen/ts_20"
+                android:shadowColor="@color/color_000000_60"
+                android:shadowDx="0"
+                android:shadowDy="0"
+                android:shadowRadius="3"
+                android:text="@string/sp_login" />
+
+            <Button
+                android:id="@+id/btnRegist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="@dimen/vs_20"
+                android:background="@drawable/button_splash"
+                android:focusable="true"
+                android:textColor="@android:color/white"
+                android:textSize="@dimen/ts_20"
+                android:shadowColor="@color/color_000000_60"
+                android:shadowDx="0"
+                android:shadowDy="0"
+                android:shadowRadius="3"
+                android:text="@string/sp_register" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

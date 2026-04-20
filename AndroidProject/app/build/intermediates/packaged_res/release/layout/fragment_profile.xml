@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- 个人信息内容 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/vs_30"
+            android:paddingTop="@dimen/vs_20"
+            android:paddingBottom="@dimen/vs_15">
+
+            <View
+                android:layout_width="@dimen/vs_5"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/vs_8"
+                android:layout_marginEnd="@dimen/vs_12"
+                android:layout_marginRight="@dimen/vs_12"
+                android:layout_marginBottom="@dimen/vs_8"
+                android:background="?attr/color_theme" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/vs_50"
+                android:drawablePadding="@dimen/vs_10"
+                android:gravity="center"
+                android:text="@string/prf_profile"
+                android:textColor="@android:color/white"
+                android:textSize="@dimen/ts_34"
+                android:textStyle="bold"
+                android:shadowColor="@color/color_000000_80"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="1" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.3"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/hm_profile"
+                    android:layout_width="@dimen/vs_120"
+                    android:layout_height="@dimen/vs_120"
+                    android:src="@drawable/hm_profile" />
+
+                <Button
+                    android:id="@+id/btnLogout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/vs_20"
+                    android:layout_marginTop="@dimen/vs_40"
+                    android:background="@drawable/button_splash"
+                    android:focusable="true"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/ts_20"
+                    android:shadowColor="@color/color_000000_60"
+                    android:shadowDx="0"
+                    android:shadowDy="0"
+                    android:shadowRadius="3"
+                    android:text="@string/prf_logout" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="0.7"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/username"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/vs_50"
+                    android:layout_marginVertical="@dimen/vs_10"
+                    android:text="@string/prf_account"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/ts_24"
+                    android:textStyle="bold"
+                    android:shadowColor="@color/color_000000_80"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="1" />
+
+                <TextView
+                    android:id="@+id/enable_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/vs_50"
+                    android:layout_marginVertical="@dimen/vs_10"
+                    android:text="@string/prf_enbTime"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/ts_24"
+                    android:textStyle="bold"
+                    android:shadowColor="@color/color_000000_80"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="1" />
+
+                <TextView
+                    android:id="@+id/expire_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/vs_50"
+                    android:layout_marginVertical="@dimen/vs_10"
+                    android:text="@string/prf_expTime"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/ts_24"
+                    android:textStyle="bold"
+                    android:shadowColor="@color/color_000000_80"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="1" />
+
+                <TextView
+                    android:id="@+id/clientIp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/vs_50"
+                    android:layout_marginVertical="@dimen/vs_10"
+                    android:text="@string/prf_clientIp"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/ts_24"
+                    android:textStyle="bold"
+                    android:shadowColor="@color/color_000000_80"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="1" />
+
+                <TextView
+                    android:id="@+id/clientArea"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/vs_50"
+                    android:layout_marginVertical="@dimen/vs_10"
+                    android:text="@string/prf_clientArea"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/ts_24"
+                    android:textStyle="bold"
+                    android:shadowColor="@color/color_000000_80"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="1" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

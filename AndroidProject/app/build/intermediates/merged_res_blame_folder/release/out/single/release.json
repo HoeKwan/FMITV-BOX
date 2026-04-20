@@ -1,0 +1,830 @@
+[
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_home_sort.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_home_sort.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_epglist.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_epglist.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_activity_apps.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/activity_apps.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_activity_fast_search.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/activity_fast_search.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_live_channel.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_live_channel.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/raw_index.html.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/raw/index.html"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_dialog_select.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_dialog_select.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_grid.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_grid.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_vod_play.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/vod_play.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_button_detail_collect.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/button_detail_collect.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_input_search.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/input_search.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_play_skip.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/play_skip.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_series_flag.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_series_flag.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_view_load_more.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_view_load_more.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_loading.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_loading.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_fragment_history.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_search_checkall.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_search_checkall.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_ic_clock.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/ic_clock.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/color_font_home_selector.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/color/font_home_selector.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_fragment_settings.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_player_control_vod_seek_thumb_press.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_player_control_vod_seek_thumb_press.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_app_bg.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/app_bg.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_grid_filter.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_grid_filter.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_play_progress_vertical.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/play_progress_vertical.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_about.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_about.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_unlock.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_unlock.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_fragment_profile.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_activity_search.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/activity_search.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_mobile.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_mobile.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_play_parse.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_play_parse.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_player_control_vod_seek.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_player_control_vod_seek.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_empty.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_empty.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_img_placeholder.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_img_placeholder.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_aspect.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_aspect.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_homeoption.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_homeoption.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_button_detail_preview.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/button_detail_preview.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_player_control_vod_seek_thumb.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_player_control_vod_seek_thumb.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_input_dialog_api_input.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/input_dialog_api_input.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_user_search.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_user_search.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_box_controller_bottom_bg.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/box_controller_bottom_bg.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_folder.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_folder.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_film.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_film.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_audio.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_audio.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_setting_sort_focus.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_setting_sort_focus.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_vod_skip.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/vod_skip.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_thumb_year.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_thumb_year.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_player_vod_control_view.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/player_vod_control_view.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable-v21_button_dialog_vod.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable-v21/button_dialog_vod.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_scrollviewleft.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/scrollviewleft.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_home.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_home.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_series.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_series.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout-v21_dialog_search_subtitle.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout-v21/dialog_search_subtitle.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_circle_node.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_circle_node.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_bg_live.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/bg_live.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_update.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_update.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_setting.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_setting.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_alist.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_alist.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_flow_tag_bg.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/flow_tag_bg.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_ic_notify_next.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/ic_notify_next.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_sort.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_sort.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_subtitle_circle.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/subtitle_circle.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_source_flag_focus.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_source_flag_focus.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_grid_filter.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_grid_filter.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_box_controller_top_bg.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/box_controller_top_bg.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_app_icon.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/app_icon.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_tip.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_tip.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_button_uc_select.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/button_uc_select.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_play_brightness.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/play_brightness.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_ic_notify_play.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/ic_notify_play.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_search_word_split.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_search_word_split.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_back.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_back.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_push.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_push.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_drive.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_drive.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_clear.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_clear.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/raw_script.js.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/raw/script.js"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_user_delete.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_user_delete.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_scrollviewright.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/scrollviewright.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_folder.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_folder.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_user_home.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_user_home.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_fav.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_fav.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_user_focus.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_user_focus.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable-v21_shape_setting_model_focus.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable-v21/shape_setting_model_focus.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_ic_play_pre.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/ic_play_pre.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_anim_loading.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/anim_loading.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_item_bg_selector_left.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/item_bg_selector_left.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_setting_menu.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_setting_menu.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_play_progress_horizontal.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/play_progress_horizontal.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_source_series_focus.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_source_series_focus.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_search.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_search.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_set_hm.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/set_hm.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_thumb_note.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_thumb_note.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_fragment_grid.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/fragment_grid.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_remote.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_remote.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_loadsir_loading_layout.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/loadsir_loading_layout.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_activity_splash.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_player_control_vod_seek_thumb_normal.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_player_control_vod_seek_thumb_normal.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_play_rewind.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/play_rewind.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_dialog_filter_bg.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_dialog_filter_bg.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_img_logo_placeholder.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/img_logo_placeholder.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_wifi_no.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_wifi_no.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_source_flag_line.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_source_flag_line.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_desc.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_desc.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_activity_push.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/activity_push.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_thumb_lang.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_thumb_lang.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_trash_solid.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_trash_solid.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_ic_pause.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/ic_pause.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_search_lite.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_search_lite.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_set_setting.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/set_setting.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_button_home_sort_focus.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/button_home_sort_focus.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_play_volume.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/play_volume.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_activity_drive.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/activity_drive.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_set_play.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/set_play.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_play_pause.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/play_pause.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_apps.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_apps.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_settings.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_settings.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_live_select.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_live_select.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_grid_filter_value.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_grid_filter_value.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable-xxhdpi-2100x1080_app_bg.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable-xxhdpi-2100x1080/app_bg.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_speed_hint.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_speed_hint.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_live_focus.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_live_focus.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_replay.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_replay.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout-v21_activity_play.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout-v21/activity_play.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/font_advent_pro_extralight.ttf.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/font/advent_pro_extralight.ttf"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_loadsir_empty_layout.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/loadsir_empty_layout.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_activity_home.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/activity_home.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_search_clearall.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_search_clearall.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_activity_live_play.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/activity_live_play.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_fragment_home.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_file.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_file.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_live_setting_group.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_live_setting_group.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_drawer.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_drawer.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_profile.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_profile.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_list.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_list.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_button_splash.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/button_splash.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_webdav.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_webdav.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_item_right_bg.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/item_right_bg.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/raw_ui.css.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/raw/ui.css"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_prev.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_prev.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_select.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_select.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_user_pause_r.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_user_pause_r.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_live_setting.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_live_setting.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_dialog_bg_main.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_dialog_bg_main.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable-v21_button_detail_all.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable-v21/button_detail_all.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_play_ffwd.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/play_ffwd.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable-v21_button_dialog_main.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable-v21/button_dialog_main.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_input_splash.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/input_splash.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_activity_profile.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_user_hot_vod.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_user_hot_vod.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_live_bg_bottom.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_live_bg_bottom.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_live_channel_group.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_live_channel_group.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_grid_collect.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_grid_collect.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_quick_search.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_quick_search.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_ic_notify_pre.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/ic_notify_pre.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_search_subtitle_result.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_search_subtitle_result.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/raw_jquery.js.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/raw/jquery.js"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_type.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_type.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_user_pause.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_user_pause.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_confirm.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_confirm.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_thumb_bottom_name.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_thumb_bottom_name.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_reset.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_reset.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_circle_plus.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_circle_plus.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_subtitle.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_subtitle.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_sdcard.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_sdcard.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/raw_style.css.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/raw/style.css"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_ic_play_next.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/ic_play_next.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_lock.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_lock.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_alistdrive.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_alistdrive.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable-v21_button_home_select.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable-v21/button_home_select.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_history.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_history.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_drive.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_drive.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_htov.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/htov.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_next.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_next.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_vod_ffwd.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/vod_ffwd.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable-xxhdpi-1800x1800_app_bg.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable-xxhdpi-1800x1800/app_bg.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_live_channel_num.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_live_channel_num.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_wifi.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_wifi.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_img_loading_placeholder.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/img_loading_placeholder.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_play.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_play.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_play_play.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/play_play.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_activity_detail.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_button_detail_link.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/button_detail_link.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_player_live_control_view.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/player_live_control_view.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_pause.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_pause.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_quick_search_lite.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_quick_search_lite.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_search.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_search.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_selector_checkbox.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/selector_checkbox.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_lan.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_lan.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_app_banner.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/app_banner.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_ic_notify_pause.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/ic_notify_pause.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_subtitle.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_subtitle.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_dialog_live_password.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/dialog_live_password.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_live.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_live.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_keyboard.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_keyboard.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_item_search_word_hot.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/item_search_word_hot.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_item_bg_selector_right.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/item_bg_selector_right.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/xml_network_security_config.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_channel_num_bg.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/channel_num_bg.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_filter.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_filter.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_error.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_error.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_shape_player_tap.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/shape_player_tap.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_fragment_collect.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/fragment_collect.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_v_ffwd.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/v_ffwd.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/xml_file_paths.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/xml/file_paths.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_icon_delete.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/icon_delete.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/layout_layout_keyborad.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/layout/layout_keyborad.xml"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_vtoh.png.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/vtoh.png"
+    },
+    {
+        "merged": "cn.fmitv.tvbox.app-merged_res-50:/drawable_hm_push.xml.flat",
+        "source": "cn.fmitv.tvbox.app-main-51:/drawable/hm_push.xml"
+    }
+]

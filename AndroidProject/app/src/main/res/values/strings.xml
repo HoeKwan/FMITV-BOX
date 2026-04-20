@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">肥米影视</string>
+    <string name="app_home">首页</string>
+    <string name="app_loading">正在加载…</string>
+    <string name="app_nodata">暂无数据</string>
+    <string name="app_ok">确定</string>
+    <string name="app_cancel">取消</string>
+    <string name="app_open">开启</string>
+    <string name="app_close">关闭</string>
+    <string name="app_red">红色</string>
+    <string name="app_light_blue">浅蓝</string>
+    <string name="app_dark_blue">深蓝</string>
+    <string name="app_orange">橙色</string>
+    <string name="app_yellow">黄色</string>
+    <string name="app_purple">紫色</string>
+    <string name="app_pink">粉色</string>
+
+    // Settings Page //
+    <string name="set_up">上方</string>
+    <string name="set_down">下方</string>
+    <string name="set_rec">站点推荐</string>
+    <string name="set_hist">观看历史</string>
+    <string name="set_douban">豆瓣热播</string>
+
+    // Splash Page //
+    <string name="sp_login">登 录</string>
+    <string name="sp_register">注 册</string>
+    <string name="sp_username">邮箱</string>
+    <string name="sp_password">密码</string>
+    <string name="sp_jumping">正在跳转…</string>
+    <string name="sp_logging">正在登录…</string>
+    <string name="sp_scanTip">请扫码进行注册</string>
+    <string name="sp_scanCode">扫码登录</string>
+    <string name="sp_nobrowser">没有可用的浏览器应用</string>
+    <string name="sp_scaningQR">扫码后在手机上继续…</string>
+
+    // Home Page //
+    <string name="hm_ok">加载成功</string>
+    <string name="hm_notok">加载失败</string>
+    <string name="hm_retry">重试</string>
+    <string name="hm_cancel">取消</string>
+    <string name="hm_exit">確定要退出吗?</string>
+    <string name="hm_exit_live">確定要退出电视吗?</string>
+    <string name="hm_date1">M月d日</string>
+    <string name="hm_date2" translatable="false">HH:mm</string>
+    <string name="hm_profile">个人信息</string>
+    <string name="hm_hist">历史</string>
+    <string name="hm_live">电视</string>
+    <string name="hm_search">搜索</string>
+    <string name="hm_push">推送</string>
+    <string name="hm_file">文件</string>
+    <string name="hm_fav">收藏</string>
+    <string name="hm_setting">设置</string>
+    <string name="hm_update">更新</string>
+    <string name="hm_updateLog">更新日志</string>
+    <string name="hm_hist_del">已删除当前记录</string>
+    <string name="hm_cache_del">已删除缓存</string>
+    <string name="hm_downloading">更新包后台下载中…</string>
+    <string name="hm_invalid_path">安装包路径无效</string>
+    <string name="hm_downloaded">更新包下载完成，正在跳转安装…</string>
+
+    // Profile //
+    <string name="prf_profile">个人信息</string>
+    <string name="prf_collect">收藏夹</string>
+    <string name="prf_history">历史记录</string>
+    <string name="prf_logout">退出登录</string>
+    <string name="prf_account">账号</string>
+    <string name="prf_enbTime">注册时间</string>
+    <string name="prf_expTime">到期时间</string>
+    <string name="prf_clientIp">登录IP</string>
+    <string name="prf_clientArea">登录地区</string>
+    <string name="prf_confirm">你确认要退出登录吗?</string>
+
+    // Play Detail Page //
+    <string name="det_play">播放</string>
+    <string name="det_expand">全屏</string>
+    <string name="det_search">快搜</string>
+    <string name="det_sort">倒序</string>
+    <string name="det_push">推送</string>
+    <string name="det_fav">收藏</string>
+    <string name="det_fav_add">已添加收藏</string>
+    <string name="det_fav_del">已取消收藏</string>
+    <string name="det_fav_star">★ 收藏</string>
+    <string name="det_fav_unstar">☆ 收藏</string>
+    <string name="det_url">播放地址已复制</string>
+    <string name="det_year">年份</string>
+    <string name="det_area">地区</string>
+    <string name="det_lang">语言</string>
+    <string name="det_type">类型</string>
+    <string name="det_actor">演员</string>
+    <string name="det_dir">导演</string>
+    <string name="det_desc">简介</string>
+    <string name="det_pushed">推送成功</string>
+    <string name="det_pushfail">推送失败</string>
+    <string name="det_pushfail2">推送失败，远端版本不支持</string>
+
+    // Drive //
+    <string name="drv_name">存储</string>
+    <string name="drv_space">空间名称</string>
+    <string name="drv_pathurl">初始路径</string>
+    <string name="drv_alistpath">Alist地址</string>
+    <string name="drv_webdavpath">WebDAV地址</string>
+    <string name="drv_username">用户名</string>
+    <string name="drv_password">密码</string>
+    <string name="drv_result">搜索结果</string>
+    <string name="drv_type">请选择存盘类型</string>
+    <string name="drv_unsupported">不支持该媒体</string>
+    <string name="drv_sort">请选择列表排序方式</string>
+    <string name="drv_sort_byName">按名字升序</string>
+    <string name="drv_sort_byNameDesc">按名字降序</string>
+    <string name="drv_sort_byTime">按修改时间升序</string>
+    <string name="drv_sort_byTimeDesc">按修改时间降序</string>
+    <string name="drv_selFolder">选择文件夹</string>
+    <string name="drv_selFail">此文件夹之前已被添加到空间列表！</string>
+    <string name="drv_tipname">请赋予一个空间名称</string>
+    <string name="drv_alisttip">请务必填入Alist网页地址</string>
+    <string name="drv_webdavtip">请务必填入WebDav网页地址</string>
+
+    // Settings Menu Page //
+    <string name="mn_home">数据源</string>
+    <string name="mn_home_show">数据源显示</string>
+    <string name="mn_home_type">推荐</string>
+    <string name="mn_icon">按钮位置</string>
+    <string name="mn_history_num">历史条数</string>
+    <string name="mn_live_boot">启动时进直播</string>
+    <string name="mn_wall_change">换张壁纸</string>
+    <string name="mn_wall_load">壁纸更换中</string>
+    <string name="mn_wall_reset">重置壁纸</string>
+    <string name="mn_play_type">播放器</string>
+    <string name="mn_play_decode">IJK解码</string>
+    <string name="mn_ratio">画面缩放</string>
+    <string name="mn_render">渲染方式</string>
+    <string name="mn_dns">安全DNS</string>
+    <string name="mn_locale">语言</string>
+    <string name="mn_theme">主题</string>
+    <string name="mn_about">关于</string>
+    <string name="mn_purify">广告过滤</string>
+    <string name="mn_ijk_cache_play">IJK缓存</string>
+    <string name="mn_reset">重置</string>
+
+    // Settings Dialog Pop-Up //
+    <string name="dia_source">请选择数据源</string>
+    <string name="dia_hm_type">请选择列表数据</string>
+    <string name="dia_hm_icon">首页按钮位置</string>
+    <string name="dia_history">历史条数保留</string>
+    <string name="dia_history_list">配置历史列表</string>
+    <string name="dia_history_live">直播历史列表</string>
+    <string name="dia_history_epg">EPG历史列表</string>
+    <string name="dia_player">请选择默认播放器</string>
+    <string name="dia_decode">请选择IJK解码</string>
+    <string name="dia_search">请选择搜索视图</string>
+    <string name="dia_ratio">请选择默认画面缩放</string>
+    <string name="dia_render">请选择默认渲染方式</string>
+    <string name="dia_bkpkg">点击下方数据还原</string>
+    <string name="dia_dns">请选择安全DNS</string>
+    <string name="dia_locale">请选择应用语言</string>
+    <string name="dia_theme">请选择主题</string>
+    <string name="dia_confirm">确定全部删除 ?</string>
+    <string name="dia_reset">确定重置将清除配置</string>
+
+    // Settings Backup Restore Page //
+    <string name="set_permission_ok">已获得存储权限</string>
+    <string name="set_permission_fail1">获取存储权限失败</string>
+    <string name="set_permission_fail2">获取存储权限失败,请在系统设置中开启</string>
+
+    // Activity Page //
+    <string name="act_app">我的应用</string>
+    <string name="act_app_sel">确定键删除当前选中应用</string>
+    <string name="act_app_rm">删除应用</string>
+    <string name="act_fav">收藏夹</string>
+    <string name="act_fav_sel">确定键删除当前选中收藏</string>
+    <string name="act_fav_rm">删除收藏</string>
+    <string name="act_drive">存储空间</string>
+    <string name="act_hist">历史记录</string>
+    <string name="act_hist_sel">确定键删除当前选中记录</string>
+    <string name="act_hist_rm">删除记录</string>
+    <string name="act_live_play_empty_live_url">直播地址为空</string>
+    <string name="act_live_play_empty_channel">频道列表为空</string>
+    <string name="act_live_play_network_error">直播地址网络请求失败</string>
+    <string name="act_search">搜索</string>
+    <string name="act_search_clr">清空</string>
+    <string name="act_search_del">删除</string>
+    <string name="act_search_rem">远程搜索</string>
+    <string name="act_search_trend">热门搜索</string>
+    <string name="act_search_txt">请输入要搜索的内容</string>
+    <string name="act_settings">设置</string>
+    <string name="act_home">首页</string>
+    <string name="act_player">播放器</string>
+    <string name="act_system">系统</string>
+    <string name="act_push">推送剪贴板内容</string>
+    <string name="act_scanTip">手机/电脑扫描上方二维码或者直接浏览器访问地址</string>
+
+    // Search Page //
+    <string name="search_input">输入内容不能为空</string>
+    <string name="search_hotpot">热门搜索</string>
+    <string name="search_tip">猜你想搜</string>
+
+    // Fast Search Page //
+    <string name="fs_show_all">全部数据源</string>
+    <string name="fs_results">搜索结果</string>
+    <string name="global_search">全局搜索</string>
+    <string name="search">搜索</string>
+    <string name="Select_source">选择搜索源</string>
+
+    // VOD //
+    <string name="vod_audio">切换音轨</string>
+    <string name="vod_no_audio">没有音轨</string>
+    <string name="vod_sub_option">字幕选项</string>
+    <string name="vod_sub_sel">切换内置字幕</string>
+    <string name="vod_sub_na">没有内置字幕</string>
+    <string name="vod_sub_noresult">未查询到匹配字幕</string>
+    <string name="vod_sub_styleTip">设置样式成功</string>
+    <string name="vod_sub_int">内置</string>
+    <string name="vod_sub_ext">外置</string>
+    <string name="vod_sub_remote">搜索</string>
+    <string name="vod_sub_size">大小</string>
+    <string name="vod_sub_delay">延迟</string>
+    <string name="vod_sub_search">搜索</string>
+    <string name="vod_sub_off">字幕已关闭</string>
+    <string name="vod_sub_on">字幕已开启</string>
+    <string name="vod_remaining_time">影片剩余</string>
+    <string name="vod_ends_at">影片结束</string>
+    <string name="vod_top">已经是第一集了</string>
+    <string name="vod_end">已经是最后一集了</string>
+    <string name="vod_preparing">正在获取播放信息</string>
+    <string name="vod_preparing2">正在嗅探播放地址</string>
+    <string name="vod_preparing3">正在解析播放地址</string>
+    <string name="vod_error">解析错误</string>
+    <string name="vod_api">解析接口</string>
+
+    // Live //
+    <string name="live_noinfo">暂无节目信息</string>
+    <string name="live_source">源</string>
+    <string name="live_line">线路</string>
+    <string name="live_yesterday">昨天</string>
+    <string name="live_today">今天</string>
+    <string name="live_tomorrow">明天</string>
+    <string name="live_afterTomorrow">后天</string>
+    <string name="live_updatedList">频道列表已更新</string>
+    <string name="live_tipRetry">使用超时重载将关闭超时换源</string>
+    <string name="live_tipResource">使用超时换源将关闭超时重载</string>
+    <string name="live_password">请输入密码</string>
+    <string name="live_playback">回看</string>
+    <string name="live_program">节 目</string>
+    <string name="live_info">信 息</string>
+    <string name="live_noepg">暂无节目信息…</string>
+    <string name="live_selsource">线路选择</string>
+    <string name="live_asRatio">画面比例</string>
+    <string name="live_decoding">播放解码</string>
+    <string name="live_reload">断流重载</string>
+    <string name="live_resrc">超时换源</string>
+    <string name="live_pref">偏好设置</string>
+    <string name="live_default">默认</string>
+    <string name="live_fill">填充</string>
+    <string name="live_ori">原始</string>
+    <string name="live_crop">裁剪</string>
+    <string name="live_amplayer">系统解码</string>
+    <string name="live_ijkhw">IJK硬解</string>
+    <string name="live_ijksoft">IJK软解</string>
+    <string name="live_exoplayer">EXO</string>
+    <string name="live_off">关</string>
+    <string name="live_showTime">显示时间</string>
+    <string name="live_showNet">显示网速</string>
+    <string name="live_showPos">显示进度</string>
+    <string name="live_upList">更新列表</string>
+    <string name="live_chrev">换台反转</string>
+    <string name="live_carev">跨选分类</string>
+    <string name="live_sec">秒</string>
+    <string name="live_pwderr">密码错误</string>
+    <string name="live_selch">请先选择频道</string>
+
+    // EXO Player
+    <string name="exo_track_selection_title_video">视频</string>
+    <string name="exo_track_selection_title_audio">音频</string>
+    <string name="exo_track_selection_title_text">文字</string>
+    <string name="exo_track_selection_none">无</string>
+    <string name="exo_track_selection_auto">自动</string>
+    <string name="exo_track_unknown">未知</string>
+    <string name="exo_track_resolution" translatable="false">%1$d × %2$d</string>
+    <string name="exo_track_mono">单声道</string>
+    <string name="exo_track_stereo">立体声</string>
+    <string name="exo_track_surround">环绕声</string>
+    <string name="exo_track_surround_5_point_1">5.1 环绕声</string>
+    <string name="exo_track_surround_7_point_1">7.1 环绕声</string>
+    <string name="exo_track_role_alternate">替用轨</string>
+    <string name="exo_track_role_supplementary">补充轨</string>
+    <string name="exo_track_role_commentary">旁白</string>
+    <string name="exo_track_role_closed_captions">字幕</string>
+    <string name="exo_track_bitrate" translatable="false">%1$.2f Mbps</string>
+    <string name="exo_item_list" translatable="false">%1$s，%2$s</string>
+
+    <string-array name="doh_name">
+        <item>System</item>
+        <item>Tencent</item>
+        <item>Alibaba</item>
+        <item>360</item>
+    </string-array>
+
+    <string-array name="doh_url">
+        <item />
+        <item>https://doh.pub/dns-query</item>
+        <item>https://dns.alidns.com/dns-query</item>
+        <item>https://doh.360.cn/dns-query</item>
+    </string-array>
+
+</resources>

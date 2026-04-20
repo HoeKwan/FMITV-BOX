@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal">
+
+    <!-- 左侧垂直按钮区域 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginHorizontal="@dimen/vs_20"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/profileBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginVertical="@dimen/vs_20"
+            android:padding="@dimen/vs_30"
+            android:background="@drawable/button_uc_select"
+            android:clickable="true"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/ts_24"
+            android:text="@string/prf_profile"
+            android:drawableStart="@drawable/hm_profile"
+            android:drawablePadding="8dp"
+            android:shadowColor="@color/color_000000_80"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="1"/>
+
+        <Button
+            android:id="@+id/collectBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginVertical="@dimen/vs_20"
+            android:padding="@dimen/vs_30"
+            android:background="@drawable/button_uc_select"
+            android:clickable="true"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/ts_24"
+            android:text="@string/prf_collect"
+            android:drawableStart="@drawable/hm_fav"
+            android:drawablePadding="8dp"
+            android:shadowColor="@color/color_000000_80"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="1"/>
+
+        <Button
+            android:id="@+id/historyBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginVertical="@dimen/vs_20"
+            android:padding="@dimen/vs_30"
+            android:background="@drawable/button_uc_select"
+            android:clickable="true"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/ts_24"
+            android:text="@string/prf_history"
+            android:drawableStart="@drawable/hm_history"
+            android:drawablePadding="8dp"
+            android:shadowColor="@color/color_000000_80"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="1"/>
+
+        <Button
+            android:id="@+id/SettingsBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginVertical="@dimen/vs_20"
+            android:padding="@dimen/vs_30"
+            android:background="@drawable/button_uc_select"
+            android:clickable="true"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/ts_24"
+            android:text="@string/hm_setting"
+            android:drawableStart="@drawable/hm_settings"
+            android:drawablePadding="8dp"
+            android:shadowColor="@color/color_000000_80"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="1"/>
+
+    </LinearLayout>
+
+    <!-- 右侧内容区域 -->
+    <cn.fmitv.tvbox.ui.tv.widget.NoScrollViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>
